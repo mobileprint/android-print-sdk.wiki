@@ -7,12 +7,12 @@
 
 5. Add the following new line into the same settings.gradle file in your project:
 
-        project(':droidprint').projectDir = new File('./DroidPrint/app')
+        project(':droidprint').projectDir = new File('./DroidPrint/mobileprintsdk')
 
     As a result, it should look something like this:
 
         include ':app', ':droidprint'
-        project(':droidprint').projectDir = new File('./DroidPrint/app')
+        project(':droidprint').projectDir = new File('./DroidPrint/mobileprintsdk')
         
     Make sure that './DroidPrint/app' directory is pointing to the correct location. 
 
